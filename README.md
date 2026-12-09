@@ -11,10 +11,12 @@ This repo holds only the installer and these instructions; the source code is pr
 ## What he does
 - **Talk to him:** say "Jarvis" in a sentence, or click the arc reactor. He answers out loud and in chat.
 - **Discord-call ear:** people in your voice call can say "Jarvis …" too, and cut him off.
+- **Discord bot (v0.3.0):** joins your voice channel, chats in text (@mention or `/jarvis`), has a live `/jarvis-panel`, and can chat with a friend's AI bot. Nothing from Discord is kept: chats delete after 5 quiet minutes.
+- **Make him yours:** change his name, wake word, personality and voice in Settings.
 - **PC control** (only if you switch it on): opens apps, types, clicks, takes notes, sends Discord messages.
 - **Sees your screen** when you ask him to look.
 - **Web search**, a memory of you, and a coder brain that can write code.
-- **The arc reactor:** JARVIS lives as a small reactor on your desktop. Right-click it for the menu; hover the ring buttons for their names.
+- **The arc reactor:** JARVIS lives as a small reactor on your desktop. Right-click it to open the module ring; hover the buttons for their names.
 - **Themes:** crimson (default), arc blue, emerald, gold, violet, ember and stealth, plus your own colours.
 - **Updates page:** shows new versions from this repo and installs them when you click.
 
