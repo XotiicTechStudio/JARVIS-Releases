@@ -10,7 +10,7 @@ A local AI assistant for **Windows, macOS and Linux**, inspired by the movies. E
 |---|---|
 | Windows 10/11 (64-bit) | `JARVIS-Setup-<version>.exe` |
 | macOS (Apple Silicon, M1 or newer) | `JARVIS-<version>-macOS-arm64.dmg` |
-| Linux (x86-64) | `JARVIS-<version>-Linux-x86_64.AppImage` |
+| Linux (x86-64) | `JARVIS-<version>-Linux-x86_64.AppImage` (on hold: the latest Linux build is older) |
 
 This repo holds only the downloads and these instructions; the source code is private.
 
@@ -62,7 +62,9 @@ This repo holds only the downloads and these instructions; the source code is pr
 4. For PC control: an X11 session with `xdotool`, plus a screenshot tool (gnome-screenshot, spectacle, scrot or grim).
 5. Optional: check the file with `sha256sum JARVIS-*.AppImage` and compare it with the release notes.
 
-On Mac and Linux, JARVIS's screen is his **command center**: chat, voice, the arc reactor and his talking face, approvals, memory, Discord and PC control, in its own window (Mac) or your browser (Linux). It only listens on your own computer, with a secret key that changes every launch.
+On a **Mac**, JARVIS is a full app like on Windows: the same pages, the Setup Guide on first start, his hologram, the floating dock, a System Overview widget, colour themes and an icon in the menu bar. If you made his picture face on your Windows PC, bring it over in **Settings → Hologram face** (load the two face files, or get them from your linked PC).
+
+On **Linux**, JARVIS's screen is his command center in your browser. It only listens on your own computer, with a secret key that changes every launch.
 
 ## What works where
 | Feature | Windows | macOS | Linux |
@@ -77,11 +79,27 @@ On Mac and Linux, JARVIS's screen is his **command center**: chat, voice, the ar
 | Game mode | ✔ | ✔ | ✔ |
 | Hearing PC audio (Discord through your speakers) | ✔ | needs BlackHole (free)* | ✔ |
 | Desktop reactor and module ring | ✔ | – | – |
+| Linked PCs (one JARVIS across your PCs) | ✔ | ✔ | – |
 | In-app updates | ✔ | download the new build | download the new build |
 
 \* The Discord bot hears calls directly, so most people don't need this.
 
 When something isn't available on your system, JARVIS says "Not done: …" with the reason. He doesn't pretend.
+
+## Linked PCs (Windows + Mac)
+Link your PCs and JARVIS works across them over the internet: ask your Mac something from your Windows PC ("Jarvis, ask my Mac how much storage is left"), send a chat to the other PC and carry on there, or copy his face to the Mac.
+
+1. Install **Tailscale** (https://tailscale.com, free for personal use) on both PCs and sign in with the **same account**.
+2. In JARVIS on both: **Settings → Linked PCs → Link this PC with my other PCs**. Allow it if the firewall asks.
+3. On one PC press **Show a pairing code**. On the other, type that PC's Tailscale address (`100.x.y.z`, shown in the Tailscale menu) and the code, then press **Link**.
+4. To send a chat: open it in **Chat** and press **Send to my other PC**.
+
+How it stays safe:
+- Off until you turn it on. It only works between your own Tailscale devices, which encrypts everything; no router ports are opened.
+- The pairing code works once, for 10 minutes, and dies after 5 wrong tries.
+- Every message is signed, so it can't be faked or replayed.
+- Each PC keeps its own rules. A linked PC can't use tools unless you allow it on that PC (and never ones that need your OK), and it can never approve anything.
+- **Unlink** in Settings removes the other PC's key at once.
 
 ## Where your stuff goes
 - **Windows:** the program is in `C:\Program Files\JARVIS`. Your chats, memory and settings go in `D:\JARVIS Files\App`, or `%LOCALAPPDATA%\JARVIS` if you have no D: drive. Uninstalling removes the program and keeps your data.
