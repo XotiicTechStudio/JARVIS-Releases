@@ -18,7 +18,12 @@ This repo holds only the downloads and these instructions; the source code is pr
 - **Talk to him:** say "Jarvis" in a sentence, or click the arc reactor. He answers out loud and in chat. Say just "Jarvis" and he answers "Yes?" and waits.
 - **Discord bot:** joins your voice channel and hears everyone in the call (including Discord's encrypted calls), chats in text (@mention or `/jarvis`), has a live `/jarvis-panel`, and can chat with a friend's AI bot. Nothing from Discord is kept: chats delete after 5 quiet minutes.
 - **Discord page:** live stats, everyone in the call, and a feed of what the bot hears, thinks and says. Test mode lets the bot hear you too, so you can test it alone.
-- **Make him yours:** change his name, wake word, personality and voice in Settings.
+- **Make him yours:** keep J.A.R.V.I.S. or give him your own name (the first setup asks, or Settings). The name shows everywhere in the app. Change his wake word, personality and voice too.
+- **His blue hologram face:** ships with every install and is what you see by default. Prefer the arc reactor, just the floating orb, or one app with everything (the web panel)? Pick it in Settings.
+- **NEXORA, paper trading (Windows):** his trading app with bots that trade stocks and crypto with **paper money** at the market open. Market hours in your own time zone, the watchlist, past days, All charts and an "are the bots worth it?" scorecard. Ask him "how did the bots do today?": he reads the results and can't trade.
+- **3D printing (Windows):** he makes 3D models in Blender (real things use real measurements he looks up first, or model from a picture you show him), slices with your own eufyMake presets, checks they fit the AnkerMake M5, and prints only after you say yes.
+- **Uses your PC step by step:** "open notepad and type hello": he looks, clicks, types and checks until it's done. Esc stops him; risky steps ask you first. He can also draw in Paint.
+- **Learns:** a Learn page where he studies a topic on the web (5 minutes up to all night) and keeps notes you can read and delete.
 - **PC control** (only if you switch it on): opens apps, types, clicks, takes notes, sends Discord messages. Each system uses its own tools.
 - **Sees your screen** when you ask him to look.
 - **Web search**, a memory of you, and a coder brain that can write code.
@@ -27,6 +32,7 @@ This repo holds only the downloads and these instructions; the source code is pr
 - **Themes (Windows):** crimson (default), arc blue, emerald, gold, violet, ember and stealth, plus your own colours.
 - **Never deaf:** switching headsets or a Bluetooth drop doesn't stop him listening; he reconnects by himself.
 - **Updates page (Windows):** shows new versions from this repo and installs them when you click.
+- **Light when closed:** closing the window quits JARVIS completely, so nothing runs in the background (you can keep him in the tray instead). If Ollama isn't running, he starts it himself.
 
 ## Requirements
 - **Windows** 10 or 11 (64-bit), **macOS** on Apple Silicon (M1 or newer), or **Linux** on x86-64
@@ -79,6 +85,9 @@ On **Linux**, JARVIS's screen is his command center in your browser. It only lis
 | Game mode | ✔ | ✔ | ✔ |
 | Hearing PC audio (Discord through your speakers) | ✔ | needs BlackHole (free)* | ✔ |
 | Desktop reactor and module ring | ✔ | – | – |
+| Blue hologram face, your own assistant name | ✔ | ✔ | ✔ (name) |
+| NEXORA page (paper trading results) | ✔ | ✔ (if NEXORA runs on that Mac) | ✔ (web) |
+| 3D models, slicing and printing (AnkerMake M5) | ✔ | – | – |
 | Linked PCs (one JARVIS across your PCs) | ✔ | ✔ | – |
 | In-app updates | ✔ | download the new build | download the new build |
 
@@ -114,7 +123,7 @@ How it stays safe:
 - **PC control:** off until you switch it on. Emergency stop: push the mouse into the top-left corner.
 - **Before acting:** deleting files, running code, power actions and system changes ask you first. Sleep, restart and shut down only come up when you ask for them in plain words.
 - **People in your call:** they never get your permissions unless you allow it, and they can't touch system files.
-- **No real money:** the trading and coin features are simulation only.
+- **No real money:** NEXORA trades paper money only. Real-money trading is locked, and JARVIS himself has no way to trade.
 
 ---
 Made by **XotiicTech** · https://xotiictech.net · free for personal use.
